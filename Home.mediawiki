@@ -22,7 +22,7 @@ Welcome to the mysql-excel-mailer wiki!
 * on_error: if error send email to on_error.
 * file_name: the result file name.
 * xls_opts: XLSX options
- 
+
 ==XLS_OPTS==
 XLS_OPTS is an JSON array, like this:
 <pre>
