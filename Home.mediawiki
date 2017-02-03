@@ -39,7 +39,7 @@ Parameters:
 Global parameters:
 * text_wrap: text wrapping, this is a global parameter default is off (0/1).
 * set_optimization: [http://search.cpan.org/~jmcnamara/Excel-Writer-XLSX/lib/Excel/Writer/XLSX.pm#set_optimization()] default is off (0). 
- 
+
 Sheet parameters:
 * name: Name of worksheet.
 * autofit: Enable autofit (default enabled 1).
@@ -50,8 +50,8 @@ Sheet parameters:
 * autofilter: Enable autofilter (default off 0).
 * col_lenX: Manual col length setting.
 * tonum: ewdienat numbers un xxx xxx xxx firmat, example value:A2:A*,C2:E5,J2:J*
- 
+
 
 ==LIMITS==
- 
+
 [http://search.cpan.org/~jmcnamara/Excel-Writer-XLSX/lib/Excel/Writer/XLSX.pm#LIMITATIONS Limits]
