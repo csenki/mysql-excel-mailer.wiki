@@ -1,0 +1,57 @@
+Welcome to the mysql-excel-mailer wiki!
+
+==Fields in mailq table==
+* msg_from: Message sender
+* msg_to: Message to, there can be multiple recipients with commas.
+* msg_subjext: Subject
+* msg_body : Message body, simple text or HTML like this:
+<pre>
+<HTML>
+                     <meta http-equiv="Content-type" content="text/html; charset=utf-8" />
+                     HM, It's working.
+                     </BODY>
+</HTML>
+</PRE>
+* mode : Set of values: 1-5
+# Simple mail sending, no attachment, don't run sql_command                 (mode=1)
+# Execute sql_command and send the result in email as attachment            (mode=2)
+# Execute sql_command and save file into BASEDIR, when ready send email     (mode=3)
+# This combination of 2 and 3                                               (mode=4)
+# Execute sql_command and save file into BASEDIR, when ready not send email (mode=5)
+* sql_command : SQL command (example call p();select 1)
+* on_error: if error send email to on_error.
+* file_name: the result file name.
+* xls_opts: XLSX options
+ 
+==XLS_OPTS==
+XLS_OPTS is an JSON array, like this:
+<pre>
+{"text_wrap":"0","set_optimization":"0",
+"ws1": {"name": "Sheet","autofit": "1","hun_corr": "1","noheader": "0", "active"="0", "freeze_panes":"0",    
+        "autofilter"="0"},
+ 
+"ws2": {"name": "stat","autofit": "1","hun_corr": "1","noheader": "1","col_len0":"28","tonum":"A2:A*,C2:E5,J2:J*"}
+}
+</pre>
+
+ 
+Parameters:
+Global parameters:
+* text_wrap: text wrapping, this is a global parameter default is off (0/1).
+* set_optimization: [http://search.cpan.org/~jmcnamara/Excel-Writer-XLSX/lib/Excel/Writer/XLSX.pm#set_optimization()] default is off (0). 
+ 
+Munkalap szintű paraméterek:
+* name: Name of worksheet.
+* autofit: Enable autfoit (default enabled 1).
+* hun_corr: ugly hungarian caracter correcting.
+* noheader: Disable auto add header (default value is 0 ).
+* active: Specify which worksheet is initially visible in a multi-sheet workbook.
+* freeze_panes: This method can be used to divide a worksheet into horizontal region (default off 0).
+* autofilter: Enable autfilter (default off 0).
+* col_lenX: Manual col length setting.
+* tonum: Számokat tartalmazó oszlopok megformázása ezres csoportosítással (a típusuk marad szöveg), Pl A2:A*,C2:E5,J2:J* itt A, C, D, E és J oszlopok lesznek megformázva.
+ 
+
+==LIMITS==
+ 
+[http://search.cpan.org/~jmcnamara/Excel-Writer-XLSX/lib/Excel/Writer/XLSX.pm#LIMITATIONS Limits]
