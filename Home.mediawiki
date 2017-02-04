@@ -4,7 +4,7 @@ Welcome to the mysql-excel-mailer wiki!
 * msg_from: Message sender
 * msg_to: Message to, there can be multiple recipients with commas.
 * msg_subject: Subject
-* msg_body : Message body, simple text or HTML like this:
+* msg_body: Message body, simple text or HTML like this:
 <pre>
 <HTML>
                      <meta http-equiv="Content-type" content="text/html; charset=utf-8" />
