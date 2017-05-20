@@ -42,6 +42,7 @@ Global parameters:
 
 Sheet parameters:
 * name: Name of worksheet.
+* Author: Author of worksheet.
 * autofit: Enable autofit (default enabled 1).
 * hun_corr: ugly hungarian character correcting.
 * noheader: Disable auto add header (default value is 0 ).
