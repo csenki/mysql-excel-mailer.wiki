@@ -26,9 +26,9 @@ Welcome to the mysql-excel-mailer wiki!
 ==XLS_OPTS==
 XLS_OPTS is an JSON array, like this:
 <pre>
-{"text_wrap":"0","set_optimization":"0","Author":"Your Name","use_string_writer":"1",
+{"text_wrap":"0","set_optimization":"0","Author":"Your Name",
 "ws1": {"name": "Sheet","autofit": "1","hun_corr": "1","noheader": "0", "active"="0", "freeze_panes":"0",    
-        "autofilter"="0"},
+        "autofilter"="0","use_string_writer":"1"},
  
 "ws2": {"name": "stat","autofit": "1","hun_corr": "1","noheader": "1","col_len0":"28","tonum":"A2:A*,C2:E5,J2:J*"}
 }
@@ -39,10 +39,11 @@ Parameters:
 Global parameters:
 * text_wrap: text wrapping, this is a global parameter default is off (0/1).
 * set_optimization: [http://search.cpan.org/~jmcnamara/Excel-Writer-XLSX/lib/Excel/Writer/XLSX.pm#set_optimization()] default is off (0). 
+* Author: Author of worksheet.
 
 Sheet parameters:
 * name: Name of worksheet.
-* Author: Author of worksheet.
+
 * autofit: Enable autofit (default enabled 1).
 * hun_corr: ugly hungarian character correcting.
 * noheader: Disable auto add header (default value is 0 ).
