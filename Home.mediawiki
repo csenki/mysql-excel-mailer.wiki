@@ -26,7 +26,7 @@ Welcome to the mysql-excel-mailer wiki!
 ==XLS_OPTS==
 XLS_OPTS is an JSON array, like this:
 <pre>
-{"text_wrap":"0","set_optimization":"0",
+{"text_wrap":"0","set_optimization":"0","Author":"Your Name","use_string_writer":"1",
 "ws1": {"name": "Sheet","autofit": "1","hun_corr": "1","noheader": "0", "active"="0", "freeze_panes":"0",    
         "autofilter"="0"},
  
